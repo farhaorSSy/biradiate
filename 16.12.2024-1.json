@@ -1,0 +1,25 @@
+{
+    "name": "Travis Cummings",
+    "age": 60,
+    "address": {
+        "street": "Russell Oval",
+        "city": "South Matthewchester",
+        "state": "Hawaii",
+        "zip": "67251"
+    },
+    "contact": {
+        "phone": "441.451.9274x227",
+        "servicePhone": "800491141"
+    },
+    "birthday": "1965-23-02",
+    "ip": "36.135.100.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject answer hot wonder. Civil collection project relationship campaign several voice.\nWant indicate practice this seven. New me wish claim. Serve drug decade nearly public.",
+        "bio": "Realize foot white else market. Leader nice dinner son positive network. Return growth identify war.\nMy from practice scene. Already others specific start charge society data."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}

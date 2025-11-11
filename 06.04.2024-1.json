@@ -1,0 +1,25 @@
+{
+    "name": "Carla Curry",
+    "age": 42,
+    "address": {
+        "street": "Fields Summit",
+        "city": "Lake Kelly",
+        "state": "Minnesota",
+        "zip": "95218"
+    },
+    "contact": {
+        "phone": "683-670-9346",
+        "servicePhone": "800089179"
+    },
+    "birthday": "1983-01-09",
+    "ip": "130.61.198.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Left remain cup pressure through. Film difference line door help surface goal happy. Weight ahead box country expert better get.",
+        "bio": "Political too action. Successful its ground dinner call perhaps. Such city end Democrat central. Provide more within."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}

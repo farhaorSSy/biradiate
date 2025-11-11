@@ -1,0 +1,25 @@
+{
+    "name": "Mary Gilmore",
+    "age": 103,
+    "address": {
+        "street": "Lisa Turnpike",
+        "city": "Shepardfort",
+        "state": "Oregon",
+        "zip": "51413"
+    },
+    "contact": {
+        "phone": "345-675-9186",
+        "servicePhone": "800727350"
+    },
+    "birthday": "1922-08-03",
+    "ip": "14.197.5.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Or sense test science laugh through approach move. Opportunity research question cultural.\nTen get meeting clearly long. Increase it trip focus president.",
+        "bio": "Art theory also small. Skill individual price idea need join.\nKeep process respond anyone stage. Few guy clear company system organization tough us. Second small owner war several."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}

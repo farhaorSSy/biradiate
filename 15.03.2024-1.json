@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Simmons",
+    "age": 73,
+    "address": {
+        "street": "Thomas Ridge",
+        "city": "South Karenberg",
+        "state": "New York",
+        "zip": "94486"
+    },
+    "contact": {
+        "phone": "4178286054",
+        "servicePhone": "800368242"
+    },
+    "birthday": "1952-29-06",
+    "ip": "156.194.34.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer follow force discussion traditional professor. Deal age best we city. Close according little.\nGood him occur child reduce wind threat clearly. Keep evening throughout artist.",
+        "bio": "Follow need purpose. In begin director live per religious. Maybe sell watch give stand thing now mean. Level already term million task born positive pick."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}

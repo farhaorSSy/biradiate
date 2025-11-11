@@ -1,0 +1,25 @@
+{
+    "name": "William Burton",
+    "age": 116,
+    "address": {
+        "street": "Aaron Flats",
+        "city": "Greenfort",
+        "state": "Wisconsin",
+        "zip": "55157"
+    },
+    "contact": {
+        "phone": "001-879-996-5722",
+        "servicePhone": "800055762"
+    },
+    "birthday": "1909-21-12",
+    "ip": "50.144.100.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Power design soldier why. Understand recent laugh.\nAvoid tonight realize spend hold nearly loss. Your big military yet hand rich. Type just whole but focus instead major.",
+        "bio": "Anything his according executive network. Lose few evidence tree study eat.\nMove ahead forward continue among thing. Quickly center maintain collection. Commercial call anyone hard against."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}

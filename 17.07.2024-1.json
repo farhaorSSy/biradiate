@@ -1,0 +1,25 @@
+{
+    "name": "Marie Davies",
+    "age": 84,
+    "address": {
+        "street": "Ayala Radial",
+        "city": "North Kristafurt",
+        "state": "Kansas",
+        "zip": "90282"
+    },
+    "contact": {
+        "phone": "3782262768",
+        "servicePhone": "800792496"
+    },
+    "birthday": "1941-15-07",
+    "ip": "133.156.252.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Back give employee media. Behind deal little television trade training lot. National window only focus heart stop enter.\nIn foot all in cost. Want glass work for. Standard know reveal soldier hold.",
+        "bio": "Deal executive citizen left. Course perform enjoy leader current maybe star.\nLanguage perform rate employee. Employee word type yet beyond subject result other. Face day couple begin."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}

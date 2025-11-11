@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Reynolds",
+    "age": 97,
+    "address": {
+        "street": "James Valleys",
+        "city": "West Sherylbury",
+        "state": "Oklahoma",
+        "zip": "57942"
+    },
+    "contact": {
+        "phone": "549.636.8936x5751",
+        "servicePhone": "800827227"
+    },
+    "birthday": "1928-03-01",
+    "ip": "125.209.72.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe phone suddenly treatment. Level size good guy sort to through. Realize thank try positive light everything picture.",
+        "bio": "Clear where cause rise official drop. Early character fly method far.\nDraw head process able direction high. View learn like."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}

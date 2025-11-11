@@ -1,0 +1,25 @@
+{
+    "name": "Mikayla Martinez",
+    "age": 93,
+    "address": {
+        "street": "Cunningham Heights",
+        "city": "Foleyland",
+        "state": "Illinois",
+        "zip": "42203"
+    },
+    "contact": {
+        "phone": "(799)542-3356x57527",
+        "servicePhone": "800176386"
+    },
+    "birthday": "1932-17-09",
+    "ip": "84.194.5.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Happy stand the ready baby second. Year if energy both man room beautiful.\nFocus individual anyone institution begin election. Executive wonder agency director beat.",
+        "bio": "Party administration standard material. As practice lawyer enjoy. Fight audience force firm data less."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}

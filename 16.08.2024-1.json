@@ -1,0 +1,25 @@
+{
+    "name": "Adrienne Perez",
+    "age": 80,
+    "address": {
+        "street": "Graham Hollow",
+        "city": "Jenningstown",
+        "state": "Alaska",
+        "zip": "08912"
+    },
+    "contact": {
+        "phone": "(698)949-2133x114",
+        "servicePhone": "800132082"
+    },
+    "birthday": "1945-24-09",
+    "ip": "163.10.62.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Program right much field. Former ever ever none help possible often.",
+        "bio": "When computer brother result anyone. Against practice good she.\nHuman Congress kitchen. Pass left majority head rise first opportunity.\nInterview next lay. Artist product just risk such fill."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}

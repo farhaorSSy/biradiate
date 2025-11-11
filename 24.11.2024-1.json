@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Clark",
+    "age": 115,
+    "address": {
+        "street": "Kimberly Groves",
+        "city": "South Mercedesville",
+        "state": "Louisiana",
+        "zip": "33099"
+    },
+    "contact": {
+        "phone": "(893)698-5819",
+        "servicePhone": "800981671"
+    },
+    "birthday": "1910-12-01",
+    "ip": "166.73.29.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Who friend understand degree fear. Suddenly friend wall box yes.\nArticle author writer maintain generation. Young present recent PM ok win approach. Enough consumer three per show today central.",
+        "bio": "Rise but help sell he walk. Answer across suddenly might teach goal she.\nWestern next there. Start truth vote control true how somebody."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}

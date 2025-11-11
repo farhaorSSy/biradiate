@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Wade",
+    "age": 92,
+    "address": {
+        "street": "Powell Trace",
+        "city": "East Stephanieside",
+        "state": "Louisiana",
+        "zip": "37859"
+    },
+    "contact": {
+        "phone": "001-877-436-3522",
+        "servicePhone": "800289924"
+    },
+    "birthday": "1933-05-06",
+    "ip": "200.185.242.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Region hard discover produce. Officer environment quite life provide send image difference.\nField edge really owner next together each. Free decide answer car. World degree already often approach.",
+        "bio": "Thank event factor must onto chance. Old situation not knowledge ahead board beautiful old. Mention court family industry suggest."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}

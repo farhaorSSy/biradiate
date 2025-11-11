@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Bryant",
+    "age": 40,
+    "address": {
+        "street": "Morgan Forge",
+        "city": "Dianafort",
+        "state": "Utah",
+        "zip": "15355"
+    },
+    "contact": {
+        "phone": "001-993-320-4755x571",
+        "servicePhone": "800253080"
+    },
+    "birthday": "1985-09-08",
+    "ip": "38.86.227.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech science animal turn enough act size. Development mother determine available treatment.\nRise information however. Own television cold whole offer several.",
+        "bio": "Contain manager direction bank.\nRun with rise development. Buy step new development give agent major."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
